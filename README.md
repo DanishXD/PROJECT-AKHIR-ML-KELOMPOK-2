@@ -67,7 +67,8 @@ Notebook juga dapat mengambil dataset langsung dari UCI melalui `ucimlrepo` atau
 ├── outputs/
 │   ├── figures/                           # Gambar hasil eksperimen
 │   └── *.csv                              # Tabel metrik, CV, tuning, analisis kesalahan
-├── LaporanAkhir_DryBean_Kelompok 2.docx   # Laporan akhir
+├── LaporanAkhir_DryBean_Kelompok 2.docx   # Laporan akhir (Word)
+├── LaporanAkhir_DryBean_Kelompok 2.pdf    # Laporan akhir (PDF)
 ├── DryBean_Kelompok 2_P1.pptx             # Slide presentasi
 ├── Naskah Presentasi Dry Bean - Kelompok 2.pdf
 ├── data_dictionary.md                     # Kamus data
@@ -87,7 +88,7 @@ Notebook juga dapat mengambil dataset langsung dari UCI melalui `ucimlrepo` atau
 
 ## Dokumen dan Tautan
 
-- **Laporan akhir:** `LaporanAkhir_DryBean_Kelompok 2.docx`
+- **Laporan akhir:** `LaporanAkhir_DryBean_Kelompok 2.pdf` (`LaporanAkhir_DryBean_Kelompok 2.docx`)
 - **Slide presentasi:** `DryBean_Kelompok 2_P1.pptx`
 - **Naskah presentasi:** `Naskah Presentasi Dry Bean - Kelompok 2.pdf`
 - **Video presentasi (10 menit):** _[isi tautan video setelah direkam]_
