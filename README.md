@@ -92,5 +92,5 @@ Notebook memuat dataset dari folder lokal `dataset/DryBeanDataset/`; bila file l
 - **Laporan akhir:** `LaporanAkhir_DryBean_Kelompok 2.pdf` (`LaporanAkhir_DryBean_Kelompok 2.docx`)
 - **Slide presentasi:** `DryBean_Kelompok 2_P1.pptx`
 - **Naskah presentasi:** `Naskah Presentasi Dry Bean - Kelompok 2.pdf`
-- **Video presentasi (10 menit):** _[isi tautan video setelah direkam]_
+- **Video presentasi (10 menit):** https://drive.google.com/file/d/1zhs-OQy99MGpVCcfrbIQr-C6GAgwDjS0/view?usp=sharing
 - **Repositori GitHub:** https://github.com/DanishXD/PROJECT-AKHIR-ML-KELOMPOK-2
