@@ -1,0 +1,4 @@
+model,mean_fit_time_detik,mean_score_time_detik,interpretabilitas
+KNN,0.0568802833557128,0.3681234836578369,"sedang (berbasis kemiripan, tanpa aturan eksplisit)"
+Decision Tree,0.3811872005462646,0.0332077503204345,tinggi (aturan keputusan dapat dibaca)
+MLP,26.60441083908081,0.0283243656158447,rendah (bobot neural network sulit diinterpretasi langsung)

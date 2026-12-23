@@ -1,0 +1,7 @@
+,versi
+python,3.14.4
+numpy,2.4.4
+pandas,2.3.3
+scikit-learn,1.8.0
+matplotlib,3.10.9
+ucimlrepo,tidak terpasang (memakai fallback unduhan UCI)

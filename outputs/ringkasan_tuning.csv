@@ -1,0 +1,4 @@
+model,parameter_terbaik,macro_f1_cv_terbaik
+MLP,"{'model__alpha': 0.01, 'model__hidden_layer_sizes': (100,)}",0.9448032324092646
+KNN,"{'model__n_neighbors': 9, 'model__weights': 'distance'}",0.9382000639417596
+Decision Tree,"{'model__max_depth': 8, 'model__min_samples_leaf': 1}",0.9187933029754826

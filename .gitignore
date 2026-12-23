@@ -1,0 +1,14 @@
+# Arsip dan berkas internal (tidak dipublikasikan)
+*.zip
+proposal_draft.*
+REVISION_LOG.md
+TRACEABILITY.md
+WORKFLOW_*.md
+Panduan_Proyek_Akhir_*.pdf
+
+# Lingkungan dan cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
