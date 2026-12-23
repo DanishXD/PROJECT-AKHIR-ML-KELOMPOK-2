@@ -53,7 +53,7 @@ Pada data uji, MLP mencapai **accuracy 0,9251** dan **macro-F1 0,9374**. Pasanga
 - **Referensi:** Koklu, M., & Ozkan, I. A. (2020). Multiclass classification of dry beans using computer vision and machine learning techniques. *Computers and Electronics in Agriculture*, 174, 105507. https://doi.org/10.1016/j.compag.2020.105507
 - **Berkas lokal:** `dataset/DryBeanDataset/` (`Dry_Bean_Dataset.xlsx`, `.arff`, `.txt`)
 
-Notebook juga dapat mengambil dataset langsung dari UCI melalui `ucimlrepo` atau mengunduh arsip resmi UCI bila paket tidak tersedia.
+Notebook memuat dataset dari folder lokal `dataset/DryBeanDataset/`; bila file lokal tidak tersedia, notebook mengambil dataset langsung dari UCI melalui `ucimlrepo` atau mengunduh arsip resmi UCI.
 
 ---
 
@@ -72,6 +72,7 @@ Notebook juga dapat mengambil dataset langsung dari UCI melalui `ucimlrepo` atau
 ├── DryBean_Kelompok 2_P1.pptx             # Slide presentasi
 ├── Naskah Presentasi Dry Bean - Kelompok 2.pdf
 ├── data_dictionary.md                     # Kamus data
+├── requirements.txt                       # Daftar dependensi Python
 └── README.md
 ```
 
@@ -80,7 +81,7 @@ Notebook juga dapat mengambil dataset langsung dari UCI melalui `ucimlrepo` atau
 ## Cara Menjalankan Notebook
 
 1. Buka `dry_bean_classification.ipynb` di Jupyter Notebook atau Google Colab.
-2. Pasang dependensi (sel pertama notebook sudah menjalankan `!pip install -q ucimlrepo openpyxl`). Pustaka utama: `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `openpyxl`, `ucimlrepo`.
+2. Pasang dependensi dengan `pip install -r requirements.txt`, atau di Google Colab jalankan `%pip install -q ucimlrepo openpyxl requests` (lihat sel Dependensi di awal notebook). Pustaka utama: `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `openpyxl`, `requests`, `ucimlrepo`.
 3. Jalankan seluruh sel dari atas ke bawah. Notebook menggunakan `RANDOM_STATE = 42` dan menulis hasil ke folder `outputs/`.
 4. Hasil yang sudah dijalankan tersedia di folder `outputs/`, sehingga tabel dan gambar dapat diperiksa tanpa menjalankan ulang pelatihan.
 
